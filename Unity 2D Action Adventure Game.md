@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/SnDFmIqY2wdZEbZ5v">
+  <a href="https://share.google/33Wsah5n1UnKQQvuR">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Open the Guide" />
   </a>
 </div>
@@ -207,7 +207,7 @@ Add FSM boss.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/SnDFmIqY2wdZEbZ5v">
+  <a href="https://share.google/33Wsah5n1UnKQQvuR">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Start the Guide" />
   </a>
 </div>
@@ -328,7 +328,7 @@ Yes — Tilemap.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/SnDFmIqY2wdZEbZ5v">
+  <a href="https://share.google/33Wsah5n1UnKQQvuR">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-115E59?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Open the Guide" />
   </a>
 </div>
